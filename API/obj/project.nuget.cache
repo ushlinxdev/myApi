@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "OqvXmSTnAI4=",
+  "success": true,
+  "projectFilePath": "/home/daniel-selva/projects/projectNet/myApi/API/API.csproj",
+  "expectedPackageFiles": [
+    "/home/daniel-selva/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/home/daniel-selva/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
